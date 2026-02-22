@@ -15,16 +15,17 @@
     "indent_size": 4
   },
   "files": {
-    "solution": [],
-    "test": [],
-    "example": [],
-    "exemplar": []
-  },
-  "exercises": {
-    "concept": [],
-    "practice": []
-  },
-  "concepts": [],
-  "key_features": [],
-  "tags": []
+    "solution": [
+      "%{snake_slug}.jai"
+    ],
+    "test": [
+      "test.jai"
+    ],
+    "example": [
+      ".meta/example.jai"
+    ],
+    "exemplar": [
+      ".meta/exemplar.jai"
+    ]
+  }
 }
