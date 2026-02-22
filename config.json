@@ -27,5 +27,17 @@
     "exemplar": [
       ".meta/exemplar.jai"
     ]
+  },
+  "exercises": {
+    "practice": [
+      {
+        "slug": "hello-world",
+        "name": "Hello World",
+        "uuid": "1138be6d-50dc-4a45-9ebf-147292916c18",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 1
+      }
+    ]
   }
 }
